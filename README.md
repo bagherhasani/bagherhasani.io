@@ -2,18 +2,18 @@
 
 My name is Ji Yuan "Steven" Feng, I am a robotics engineer at NVIDIA, building the next generation simulation platforms for training and deploying sophisticated robots.
 
-This repo contains the source code to my personal website. 
+This repo contains the source code to my personal website.
 
 Checkout my site at: https://stevenf7.github.io/
 
 ## Development
 
-To install dependencies: 
+To install dependencies:
 ```bash
 npm install
 ```
 
-To run it locally: 
+To run it locally:
 ```bash
 npm start
 ```
@@ -39,10 +39,11 @@ Every Pull Request automatically triggers a build check to ensure:
 - Gatsby builds successfully
 - No breaking changes are introduced
 
-## Manual Deployment
+## Deployment for Forked Repositories
 
-Running this command in your local terminal will deploy your current branch to "main" branch and update gh pages. There is no checks, and forces update immediately
+If you have forked this repository, the `npm run deploy` command will likely fail due to authentication issues. To deploy your version of the site, follow these steps:
 
-```bash
-npm run deploy
-```
+1.  Ensure your code is on a branch (e.g., `main` or `develop`).
+2.  Create a new branch named `production` from your development branch.
+3.  Push the `production` branch to your forked repository on GitHub.
+4.  This will trigger the GitHub Action defined in `.github/workflows/deploy.yml`, which will build and deploy the site to your GitHub Pages.
